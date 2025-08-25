@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Flow</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<h1>Task Flow</h1>
+<a href="/new">Nova Tarefa</a>
+<ul>
+    <% tasks.forEach(task => { %>
+        <li>
+            <strong><%= task.title %></strong> - <%= task.description %> - <%= task.due_date %>
+            <a href="/edit/<%= task.id %>">Editar</a>
+            <a href="/delete/<%= task.id %>">Excluir</a>
+        </li>
+    <% }) %>
+</ul>
+</body>
+</html>
